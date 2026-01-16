@@ -1,0 +1,25 @@
+# Build results
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+Logs/
+
+# Visual Studio
+.vs/
+*.user
+*.rsuser
+*.suo
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# NuGet
+*.nupkg
+packages/
+*.snupkg
+
+# Other
+*.swp
+*.tmp
